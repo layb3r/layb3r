@@ -10,35 +10,15 @@
    </p>
 </div>
 
-<h2 style="color: #ffffff; font-family: 'Fira Code', 'Fira Sans', monospace; border-bottom: 1px solid #669f9c;"><samp>About Me</samp></h2>
+<span style="color: #ffffff; font-family: 'Fira Code', 'Fira Sans', monospace; font-size: 15px; line-height: 1.6;">
 
-<span style="color: #ffffff; font-family: 'Fira Code', 'Fira Sans', monospace;">
-<samp>My full name is Dang Dinh Trung, but you can call me Layber. I'm currently a Computer Science student at the University of Science, VNU-HCM.</samp>
-</span>
 
-<h2 style="color: #ffffff; font-family: 'Fira Code', 'Fira Sans', monospace; border-bottom: 1px solid #669f9c;"><samp>Goals</samp></h2>
 
-<span style="color: #ffffff; font-family: 'Fira Code', 'Fira Sans', monospace;">
-<ul>
-    <li><samp>Finally discovered a truly compelling AI subfield to focus on.</samp></li>
-</ul>
-</span>
+<samp>Hello! I'm Dang Dinh Trung, but please feel free to call me Layber. Currently, I am a Computer Science student at the University of Science, VNU-HCM.</samp>
 
-<h2 style="color: #ffffff; font-family: 'Fira Code', 'Fira Sans', monospace; border-bottom: 1px solid #669f9c;"><samp>Interests</samp></h2>
+<samp>My ambition is to dive deep into the world of AI, with a focus on harnessing mathematics and machine learning to design models that solve complex, real-world challenges.</samp>
 
-<span style="color: #ffffff; font-family: 'Fira Code', 'Fira Sans', monospace;">
-<ul>
-    <li><samp>Chill with math and machine learning.</samp></li>
-    <li><samp>Design deep learning models solving real-world problems.</samp></li>
-</ul>
-</span>
-
-<h2 style="color: #ffffff; font-family: 'Fira Code', 'Fira Sans', monospace; border-bottom: 1px solid #669f9c;"><samp>Other Activities</samp></h2>
-
-<span style="color: #ffffff; font-family: 'Fira Code', 'Fira Sans', monospace;">
-<ul>
-    <li><samp>Contribute an original problem to International Geometry Olympiad.</samp></li>    
-</ul>
+<samp>Beyond research and coding, I also have a deep passion for plane geometry problem-solving. This interest has even led me to contribute original problems to the Iranian Geometry Olympiad.</samp>
 </span>
 
 <br>
