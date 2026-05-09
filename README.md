@@ -1,6 +1,6 @@
 ﻿<div align="center">
    <h1 style="font-family: 'Fira Code', 'Fira Sans', monospace; color: #ffffff;">
-       Hey there, I'm Layber!
+       <samp>Hey there, I'm Layber!</samp>
    </h1>
 </div>
 
@@ -10,42 +10,42 @@
    </p>
 </div>
 
-<h2 style="color: #ffffff; font-family: 'Fira Code', monospace; border-bottom: 1px solid #669f9c;">About Me</h2>
+<h2 style="color: #ffffff; font-family: 'Fira Code', 'Fira Sans', monospace; border-bottom: 1px solid #669f9c;"><samp>About Me</samp></h2>
 
-<span style="color: #ffffff; font-family: 'Fira Code', monospace;">
-My full name is Dang Dinh Trung, but you can call me Layber. I'm currently a Computer Science student at the University of Science, VNU-HCM.
+<span style="color: #ffffff; font-family: 'Fira Code', 'Fira Sans', monospace;">
+<samp>My full name is Dang Dinh Trung, but you can call me Layber. I'm currently a Computer Science student at the University of Science, VNU-HCM.</samp>
 </span>
 
-<h2 style="color: #ffffff; font-family: 'Fira Code', monospace; border-bottom: 1px solid #669f9c;">Goals</h2>
+<h2 style="color: #ffffff; font-family: 'Fira Code', 'Fira Sans', monospace; border-bottom: 1px solid #669f9c;"><samp>Goals</samp></h2>
 
-<span style="color: #ffffff; font-family: 'Fira Code', monospace;">
+<span style="color: #ffffff; font-family: 'Fira Code', 'Fira Sans', monospace;">
 <ul>
-    <li>Finally discovered a truly compelling AI subfield to focus on.</li>
+    <li><samp>Finally discovered a truly compelling AI subfield to focus on.</samp></li>
 </ul>
 </span>
 
-<h2 style="color: #ffffff; font-family: 'Fira Code', monospace; border-bottom: 1px solid #669f9c;">Interests</h2>
+<h2 style="color: #ffffff; font-family: 'Fira Code', 'Fira Sans', monospace; border-bottom: 1px solid #669f9c;"><samp>Interests</samp></h2>
 
-<span style="color: #ffffff; font-family: 'Fira Code', monospace;">
+<span style="color: #ffffff; font-family: 'Fira Code', 'Fira Sans', monospace;">
 <ul>
-    <li>Chill with math and machine learning.</li>
-    <li>Design deep learning models solving real-world problems.</li>
+    <li><samp>Chill with math and machine learning.</samp></li>
+    <li><samp>Design deep learning models solving real-world problems.</samp></li>
 </ul>
 </span>
 
-<h2 style="color: #ffffff; font-family: 'Fira Code', monospace; border-bottom: 1px solid #669f9c;">Other Activities</h2>
+<h2 style="color: #ffffff; font-family: 'Fira Code', 'Fira Sans', monospace; border-bottom: 1px solid #669f9c;"><samp>Other Activities</samp></h2>
 
-<span style="color: #ffffff; font-family: 'Fira Code', monospace;">
+<span style="color: #ffffff; font-family: 'Fira Code', 'Fira Sans', monospace;">
 <ul>
-    <li>Contribute an original problem to International Geometry Olympiad.</li>    
+    <li><samp>Contribute an original problem to International Geometry Olympiad.</samp></li>    
 </ul>
 </span>
 
 <br>
 
 <div align="center">
-   <h3 style="font-family: 'Fira Code', monospace; color: #7ee8c0;">Connect with Me</h3>
-   <p style="font-family: 'Fira Sans', sans-serif;">
+   <h3 style="font-family: 'Fira Code', 'Fira Sans', monospace; color: #7ee8c0;"><samp>Connect with Me</samp></h3>
+   <p style="font-family: 'Fira Sans', 'Fira Code', sans-serif;">
       <samp>
          ~ <a href="https://www.facebook.com/layb3r" style="color: #6ba6ff;">facebook</a>  
          ·
